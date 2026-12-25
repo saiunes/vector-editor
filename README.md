@@ -6,6 +6,10 @@ Turn a rough sketch into an SVG logo that works on a small avatar and a large ba
 
 Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
 
+![Orbital logo template with the vector artboard, drawing tools and appearance controls](https://github.com/user-attachments/assets/8ab53ae6-b048-4acf-af96-7203efa36ec6)
+
+*Orbital logo template with the vector artboard, drawing tools and appearance controls.*
+
 ## Draw a logo that still reads at icon size
 
 1. Place a high-contrast sketch on the canvas. Preview the trace and choose a threshold that keeps the main silhouette intact.
@@ -13,7 +17,7 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 3. Duplicate the mark onto a second artboard and simplify details that disappear at small sizes.
 4. Preview the icon, check the contrast and export an SVG for the web.
 
-## Tools and features
+## Online SVG and vector editing tools
 
 | Task | What you can do |
 | --- | --- |
@@ -32,6 +36,20 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 
 > [!TIP]
 > Keep one copy of the logo with live text. Outline the lettering in a separate delivery copy when the recipient may not have the font.
+
+## What you can make
+
+Design an SVG icon set for a website, create alternate logo sizes or trace hand-drawn artwork. Compare small-size legibility before you export.
+
+## Common questions
+
+### Can I convert a PNG into a vector?
+
+Yes. Trace a bitmap, tune the threshold and clean up the resulting vector paths. Check fine details at the final size before exporting SVG.
+
+### What is the difference between SVG and PNG export?
+
+SVG retains vector geometry for scaling. PNG renders the artboard at a fixed pixel size and works well when the destination needs a raster image.
 
 ---
 
