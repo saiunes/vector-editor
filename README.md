@@ -4,7 +4,7 @@
 
 Turn a rough sketch into an SVG logo that works on a small avatar and a large banner. Draw paths by hand or trace a bitmap, then adjust the individual anchor points in your browser.
 
-Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
+You can use **SAIUNES** Vector Editor for free in your browser.
 
 ![Orbital logo template with the vector artboard, drawing tools and appearance controls](https://github.com/user-attachments/assets/8ab53ae6-b048-4acf-af96-7203efa36ec6)
 
